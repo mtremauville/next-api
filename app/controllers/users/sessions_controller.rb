@@ -5,5 +5,11 @@ module Users
       sign_in(resource_name, resource, store: false)
       render json: { user: { id: resource.id, email: resource.email } }, status: :ok
     end
+
+    private
+
+    def respond_to_on_destroy(*)
+      head :no_content
+    end
   end
 end
