@@ -88,6 +88,7 @@ production:
   primary: &primary_production
     <<: *default
     database: next_api_production
+    host: <%= ENV["DB_HOST"] %>
     username: next_api
     password: <%= ENV["NEXT_API_DATABASE_PASSWORD"] %>
   cache:
