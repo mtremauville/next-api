@@ -54,3 +54,6 @@ gem "factory_bot_rails", ">= 6.5", groups: [ :development, :test ]
 gem "faker", ">= 3.8", groups: [ :development, :test ]
 
 gem "rack-cors", ">= 3.0"
+
+gem "devise", ">= 5.0"
+gem "devise-jwt", ">= 0.13.0"
